@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Betting Odds Extractor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Betting Odds Extractor</h1>
+    </div>
+
+    <div class="site-selector">
+      <label for="siteSelect">Select Betting Site:</label>
+      <select id="siteSelect" class="site-dropdown">
+        <option value="unibet">Unibet</option>
+        <option value="thunderpicks">ThunderPicks</option>
+      </select>
+    </div>
+
+    <div class="controls">
+      <button id="extractBtn" class="btn btn-primary">Extract Odds</button>
+      <button id="copyBtn" class="btn btn-secondary" disabled>Copy Data</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div class="output-container">
+      <pre id="output" class="output"></pre>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

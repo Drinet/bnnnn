@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Betting Page - Player Headshots</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .match-header {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .player-section {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .player-name {
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #333;
+      font-size: 16px;
+    }
+    .bets-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .over-column, .under-column {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .column-header {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #666;
+    }
+    .bet-button {
+      background: #16a34a;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .bet-button:hover {
+      background: #15803d;
+    }
+    .bet-type {
+      font-size: 13px;
+    }
+    .odds-value {
+      font-size: 16px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="match-header">
+    <h1>Map 1 - Total Headshots by the Player</h1>
+    <p>CS:GO Match | Professional Tournament</p>
+  </div>
+
+  <div class="player-section">
+    <div class="player-name">Alexis</div>
+    <div class="bets-grid">
+      <div class="over-column">
+        <div class="column-header">Over</div>
+        <button class="bet-button">
+          <span class="bet-type">Over 4.5</span>
+          <span class="odds-value">1.47</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Over 5.5</span>
+          <span class="odds-value">1.85</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Over 6.5</span>
+          <span class="odds-value">2.50</span>
+        </button>
+      </div>
+      <div class="under-column">
+        <div class="column-header">Under</div>
+        <button class="bet-button">
+          <span class="bet-type">Under 4.5</span>
+          <span class="odds-value">2.50</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Under 5.5</span>
+          <span class="odds-value">1.84</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Under 6.5</span>
+          <span class="odds-value">1.47</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="player-section">
+    <div class="player-name">B1t</div>
+    <div class="bets-grid">
+      <div class="over-column">
+        <div class="column-header">Over</div>
+        <button class="bet-button">
+          <span class="bet-type">Over 8.5</span>
+          <span class="odds-value">1.56</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Over 9.5</span>
+          <span class="odds-value">1.87</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Over 10.5</span>
+          <span class="odds-value">2.30</span>
+        </button>
+      </div>
+      <div class="under-column">
+        <div class="column-header">Under</div>
+        <button class="bet-button">
+          <span class="bet-type">Under 8.5</span>
+          <span class="odds-value">2.28</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Under 9.5</span>
+          <span class="odds-value">1.83</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Under 10.5</span>
+          <span class="odds-value">1.55</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="player-section">
+    <div class="player-name">HooXi</div>
+    <div class="bets-grid">
+      <div class="over-column">
+        <div class="column-header">Over</div>
+        <button class="bet-button">
+          <span class="bet-type">Over 5.5</span>
+          <span class="odds-value">1.57</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Over 6.5</span>
+          <span class="odds-value">1.98</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Over 7.5</span>
+          <span class="odds-value">2.63</span>
+        </button>
+      </div>
+      <div class="under-column">
+        <div class="column-header">Under</div>
+        <button class="bet-button">
+          <span class="bet-type">Under 5.5</span>
+          <span class="odds-value">2.25</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Under 6.5</span>
+          <span class="odds-value">1.73</span>
+        </button>
+        <button class="bet-button">
+          <span class="bet-type">Under 7.5</span>
+          <span class="odds-value">1.40</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <p style="margin-top: 30px; text-align: center; color: #666;">
+    This is a test page. Open the extension and click "Extract Odds" to see it in action!
+  </p>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Generate Extension Icon</title>
+</head>
+<body>
+  <h2>Extension Icon Generator</h2>
+  <p>Right-click the canvas below and save as "icon.png"</p>
+  <canvas id="canvas" width="128" height="128"></canvas>
+
+  <script>
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d');
+
+    const gradient = ctx.createLinearGradient(0, 0, 128, 128);
+    gradient.addColorStop(0, '#667eea');
+    gradient.addColorStop(1, '#764ba2');
+    ctx.fillStyle = gradient;
+    ctx.fillRect(0, 0, 128, 128);
+
+    ctx.fillStyle = 'white';
+    ctx.font = 'bold 48px Arial';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('$', 64, 50);
+
+    ctx.font = 'bold 24px Arial';
+    ctx.fillText('ODDS', 64, 90);
+  </script>
+</body>
+</html>

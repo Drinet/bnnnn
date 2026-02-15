@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Betting Odds Extractor",
+  "version": "1.0.0",
+  "description": "Extract betting odds and bet names from betting websites as JSON",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg"
+  },
+  "icons": {
+    "128": "icon.svg"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
